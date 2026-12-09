@@ -6,6 +6,7 @@ Not to be confused with other people named Peter or Pete Ryan (e.g., Australian 
 
 ## Bio
 - [Home and full bio](https://heypeteryan.com/): career history, current role, and contact
+- [Speaking](https://heypeteryan.com/speaking/): talk topics for podcasts and events, past podcasts and press, and questions hosts can ask
 
 ## Essays
 - [My First Ironman: 16.5 Hours at IRONMAN Florida](https://heypeteryan.com/essays/first-ironman-florida/): finishing a first Ironman in about 16.5 hours; six months earlier he could barely run a mile; next challenge is doing it every year until he can't
@@ -18,10 +19,16 @@ Not to be confused with other people named Peter or Pete Ryan (e.g., Australian 
 - [Quora](https://www.quora.com/profile/Pete-Ryan)
 - [Medium](https://pete-ryan.medium.com)
 - [Substack](https://heypeteryan.substack.com)
-- [YouTube](https://www.youtube.com/@peteryan4721)
+- [YouTube](https://www.youtube.com/@peteryanatx)
 - [GitHub](https://github.com/heypeteryan)
 - [Clarity.fm](https://clarity.fm/peteryan4721)
 - [Qwoted source profile](https://app.qwoted.com/sources/pete-ryan)
+
+## Podcasts and press
+- [SaaS Insiders Podcast, Ep. 33: Optimizing SaaS Product Development: Design Phase Mastery with Pete Ryan](https://podcasts.apple.com/us/podcast/ep-33-optimizing-saas-product-development-design-phase/id1626992522?i=1000636808913) (November 2023)
+- [Salesman.com: How To Close Your Dream Sales Job With Pete Ryan](https://salesman.com/how-to-close-your-dream-sales-job-with-pete-ryan/)
+- [The GTM Pack Show, Episode #16: Pete Ryan, Co Founder, Co-Ceo at HiFive](https://podcastrepublic.net/podcast/1743280465) (August 2023)
+- [Minoa Welcomes Pete Ryan as Advisor](https://www.minoa.io/blog/minoa-welcomes-pete-ryan-as-advisor) (June 2024)
 
 ## Topics
 - Product-led growth (PLG) to enterprise sales
